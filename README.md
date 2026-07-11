@@ -1,6 +1,6 @@
 # web-ai
+his is the journey to learn web ai
 
-# this is the journey to learn web ai
-
-# web-llm
-# transformers.js
+# Leaning List
+ - web-llm
+ - transformers.js
