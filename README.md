@@ -1,4 +1,4 @@
-# web-ai
+# Web AI
 his is the journey to learn web ai
 
 # Leaning List
